@@ -494,37 +494,73 @@ body {
   margin: 0 auto;
 }
 
-/* Portrait positions for images/Team Photo.png (1545 x 1999).
-   Each link is centered on its portrait. Percentages scale with the image. */
-.team-hotspot {
+/* Each linked portrait has its own rectangular box.
+   Adjust LEFT, RIGHT, TOP, and BOTTOM for that person in Inspect.
+   These percentages are measured inward from the team image edges.
+   Width and height remain auto so all four edges control the box. */
+.team-portrait-box {
   position: absolute;
   display: block;
-  width: 20%;
-  height: 15.4577%;
-  transform: translate(-50%, -50%);
-  border-radius: 50%;
-  background: transparent;
+  width: auto;
+  height: auto;
+  padding: 0;
+  margin: 0;
   border: none;
-  box-shadow: none;
+  border-radius: 0;
+  background: transparent;
+  clip-path: none;
+  transform: none;
   cursor: pointer;
+  z-index: 1;
 }
 
-/* First row: Pedraza, Justice, Mons. */
-.team-hotspot.pedraza { left: 20%; top: 21.4%; }
-.team-hotspot.justice { left: 49.3%; top: 21.4%; }
-.team-hotspot.mons { left: 78.5%; top: 21.4%; }
-
-/* Second, third, and fourth rows: right-hand portraits. */
-.team-hotspot.shirvin { left: 78.5%; top: 43%; }
-.team-hotspot.jack { left: 78.5%; top: 65.3%; }
-.team-hotspot.alexia { left: 78.5%; top: 86.9%; }
-
-.team-hotspot:hover,
-.team-hotspot:focus-visible {
-  outline: 3px solid var(--primary);
-  outline-offset: 2px;
+.team-portrait-box.pedraza {
+  left: 11.132686%;
+  right: 70.485437%;
+  top: 14.707354%;
+  bottom: 71.085542%;
 }
 
+.team-portrait-box.justice {
+  left: 40.647249%;
+  right: 40.906149%;
+  top: 14.657329%;
+  bottom: 71.035517%;
+}
+
+.team-portrait-box.mons {
+  left: 70.226537%;
+  right: 11.391586%;
+  top: 14.657329%;
+  bottom: 71.085542%;
+}
+
+.team-portrait-box.shirvin {
+  left: 70.226537%;
+  right: 11.391586%;
+  top: 36.468234%;
+  bottom: 49.324662%;
+}
+
+.team-portrait-box.jack {
+  left: 70.226537%;
+  right: 11.391586%;
+  top: 58.229115%;
+  bottom: 27.513756%;
+}
+
+.team-portrait-box.alexia {
+  left: 70.226537%;
+  right: 11.391586%;
+  top: 80.040020%;
+  bottom: 5.752876%;
+}
+
+.team-portrait-box:hover,
+.team-portrait-box:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 0;
+}
 
 /* ================= CRISIS LINE ================= */
 .crisis-line-only {
@@ -764,4 +800,4 @@ body {
 /* State of Veterans website */
 /* Website Designed & Developed by David Huddleston, with contributions from Dale E. Justice & Frank C. Mons. */
 /* Copyright (c) 2026 State of Veterans. All Rights Reserved. */
-/* Unauthorized copying, modification, or distribution is strictly prohibit
+/* Unauthorized copying, modification, or distribution is strictly prohibited. */
