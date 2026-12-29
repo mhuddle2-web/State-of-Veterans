@@ -399,6 +399,56 @@ body {
   font-family: inherit;
 }
 
+
+/* ================= CONTACT ADDRESS & APPLICATION BUTTON ================= */
+.contact-mailing-address {
+  margin-top: 1.5rem;
+}
+
+.contact-mailing-address h3 {
+  margin: 0 0 0.5rem;
+}
+
+.contact-mailing-address address {
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.contact-mailing-address address a {
+  color: var(--primary);
+  text-underline-offset: 0.15em;
+}
+
+.contact-application {
+  margin-top: 1.75rem;
+}
+
+.btn-application {
+  max-width: 100%;
+  padding: 0.85rem 1.5rem;
+  background-color: #f0b429;
+  border-color: #9a6800;
+  color: #171717;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  white-space: normal;
+  box-shadow: 0 4px 12px rgba(154, 104, 0, 0.2);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-application:hover {
+  background-color: #d99a12;
+  border-color: #7a5200;
+  color: #171717;
+}
+
+.btn-application:focus-visible {
+  outline: 3px solid #6b1430;
+  outline-offset: 4px;
+}
+
 /* ================= FOOTER ================= */
 .site-footer {
   padding: 1.5rem 0;
