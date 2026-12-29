@@ -758,14 +758,16 @@ body {
   }
 }
 
-/* State of Veterans website */
-/* Website Designed & Developed by David Huddleston, with contributions from Dale E. Justice & Frank C. Mons. */
-/* Copyright (c) 2026 State of Veterans. All Rights Reserved. */
-/* Unauthorized copying, modification, or distribution is strictly prohibited. */
-
 /* ================= WIDER LAYOUT FOR LARGE SCREENS ================= */
 @media (min-width: 1600px) {
   .container:not(.nav-container) {
     max-width: 1440px;
   }
 }
+
+/* State of Veterans website */
+/* Website Designed & Developed by David Huddleston, with contributions from Dale E. Justice & Frank C. Mons. */
+/* Copyright (c) 2026 State of Veterans. All Rights Reserved. */
+/* Unauthorized copying, modification, or distribution is strictly prohibited. */
+
+
