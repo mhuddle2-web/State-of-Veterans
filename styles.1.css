@@ -479,9 +479,10 @@ body {
 
 .team-photo-map {
   position: relative;
-  display: inline-block;
+  display: block;
   width: 100%;
   max-width: 1000px;
+  margin: 0 auto;
 }
 
 .team-full-image {
@@ -493,25 +494,35 @@ body {
   margin: 0 auto;
 }
 
+/* Portrait positions for images/Team Photo.png (1545 x 1999).
+   Each link is centered on its portrait. Percentages scale with the image. */
 .team-hotspot {
   position: absolute;
   display: block;
+  width: 20%;
+  height: 15.4577%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
   background: transparent;
   border: none;
   box-shadow: none;
   cursor: pointer;
 }
 
-.pedraza { top: -5%; left: 6%; width: 28%; height: 28%; }
-.justice { top: -5%; left: 36%; width: 28%; height: 28%; }
-.mons { top: -5%; left: 66%; width: 28%; height: 28%; }
-.shirvin { top: 23%; left: 66%; width: 28%; height: 28%; }
-.jack { top: 48%; left: 36%; width: 28%; height: 28%; }
-.alexia { top: 78%; left: 69%; width: 28%; height: 28%; }
+/* First row: Pedraza, Justice, Mons. */
+.team-hotspot.pedraza { left: 20%; top: 21.4%; }
+.team-hotspot.justice { left: 49.3%; top: 21.4%; }
+.team-hotspot.mons { left: 78.5%; top: 21.4%; }
+
+/* Second, third, and fourth rows: right-hand portraits. */
+.team-hotspot.shirvin { left: 78.5%; top: 43%; }
+.team-hotspot.jack { left: 78.5%; top: 65.3%; }
+.team-hotspot.alexia { left: 78.5%; top: 86.9%; }
 
 .team-hotspot:hover,
-.team-hotspot:focus {
-  outline: none;
+.team-hotspot:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
 }
 
 
@@ -753,5 +764,4 @@ body {
 /* State of Veterans website */
 /* Website Designed & Developed by David Huddleston, with contributions from Dale E. Justice & Frank C. Mons. */
 /* Copyright (c) 2026 State of Veterans. All Rights Reserved. */
-/* Unauthorized copying, modification, or distribution is strictly prohibited. */
-
+/* Unauthorized copying, modification, or distribution is strictly prohibit
