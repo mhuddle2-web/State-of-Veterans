@@ -39,7 +39,7 @@ body {
 }
 
 .section {
-  min-height: calc(100vh - 72px);
+  min-height: 0;
   padding: 4rem 0;
   scroll-margin-top: 72px;
 }
@@ -55,7 +55,7 @@ body {
 }
 
 .section-intro {
-  max-width: 640px;
+  max-width: 40rem;
   color: var(--text-muted);
 }
 
@@ -87,7 +87,7 @@ body {
 }
 
 .sov-logo {
-  height: 42px;
+  height: 2.625rem;
   width: auto;
 }
 
@@ -174,7 +174,7 @@ body {
 }
 
 .hero-text {
-  max-width: 720px;
+  max-width: 45rem;
   margin: 0 auto;
   text-align: center;
   position: relative;
@@ -184,7 +184,7 @@ body {
 
 .hero-logo {
   display: block;
-  max-width: 220px;
+  max-width: 13.75rem;
   width: 100%;
   height: auto;
   margin: 0 auto 1.5rem;
@@ -585,9 +585,9 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 130px !important; 
+  width: 8.125rem !important; 
   height: auto !important;
-  padding: 12px 0 !important;
+  padding: 0.75rem 0 !important;
   box-sizing: border-box !important;
   text-align: center !important;
   background: #ffffff;
@@ -608,8 +608,8 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 130px !important; 
-  padding: 12px 0 !important;
+  width: 8.125rem !important; 
+  padding: 0.75rem 0 !important;
   box-sizing: border-box !important;
   background-color: #1a237e;
   color: #ffffff !important;
@@ -617,7 +617,7 @@ body {
   border-radius: 50px !important; 
   font-family: inherit;
   font-weight: bold;
-  font-size: 14px;
+  font-size: 0.875rem;
   text-transform: uppercase;
   cursor: pointer;
   box-shadow: 0 4px 6px rgba(0,0,0,0.15);
@@ -739,8 +739,7 @@ body {
     z-index: 1000;
   }
 
-  .hero,
-  .section {
+  .hero {
     min-height: calc(100vh - 60px);
   }
 
@@ -758,16 +757,21 @@ body {
   }
 }
 
-/* ================= WIDER LAYOUT FOR LARGE SCREENS ================= */
+/* ================= RESPONSIVE LARGE-SCREEN LAYOUT ================= */
+/* Keep the browser's normal text size on smaller screens. On large
+   displays, enlarge rem-based text and spacing gradually, up to twice
+   the browser's default size. Browser zoom remains available. */
 @media (min-width: 1600px) {
+  html {
+    font-size: clamp(1rem, calc(0.5rem + 0.5vw), 2rem);
+  }
+
   .container:not(.nav-container) {
-    max-width: 1440px;
+    max-width: 90rem;
   }
 }
 
 /* State of Veterans website */
 /* Website Designed & Developed by David Huddleston, with contributions from Dale E. Justice & Frank C. Mons. */
 /* Copyright (c) 2026 State of Veterans. All Rights Reserved. */
-/* Unauthorized copying, modification, or distribution is strictly prohibited. */
-
-
+/* Unauthorized copying, modification, or distribution is strictly prohi
