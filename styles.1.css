@@ -514,41 +514,6 @@ body {
   outline: none;
 }
 
-/* ================= MILITARY BRANCHES HOTSPOTS ================= */
-.branch-photo-map {
-  position: relative;
-  display: inline-block;
-  width: 100%;
-  max-width: 850px;
-}
-
-.branch-full-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.branch-hotspot {
-  position: absolute;
-  display: block;
-  background: transparent;
-  border: none;
-  box-shadow: none;
-  cursor: pointer;
-}
-
-.branch-hotspot:hover,
-.branch-hotspot:focus {
-  outline: none;
-}
-
-.branch-hotspot.air-force { top: 27%; left: 2.5%; width: 15.5%; height: 60%; }
-.branch-hotspot.navy { top: 27%; left: 18.5%; width: 15.5%; height: 60%; }
-.branch-hotspot.space-force { top: 27%; left: 34.2%; width: 15.5%; height: 60%; }
-.branch-hotspot.army { top: 27%; left: 50%; width: 15.5%; height: 60%; }
-.branch-hotspot.marines { top: 27%; left: 66%; width: 15.5%; height: 60%; }
-.branch-hotspot.coast-guard { top: 27%; left: 81.8%; width: 15.5%; height: 60%; }
 
 /* ================= CRISIS LINE ================= */
 .crisis-line-only {
